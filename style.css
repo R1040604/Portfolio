@@ -2028,7 +2028,20 @@ NEXT
 .case-study.next {
     padding-top: 20px;
 }
+.project-header h1{
+    font-size: 5rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+}
 
+.project-header .subtitle{
+    display: block;   /* zet subtitle op een nieuwe lijn */
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #000000;
+}
 /* NEXT: bredere titel en wat meer ademruimte */
 
 /* Container in het midden */
