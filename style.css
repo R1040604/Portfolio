@@ -1730,6 +1730,30 @@ body {
     margin-bottom: 1.4rem;
 }
 
+.project-header {
+    text-align: center;
+}
+
+.tags {
+    list-style: none;
+    margin: 1rem 1rem 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.tags li {
+    background: #e9d5f5;      /* lichte tint, andere kleur dan je paarse knoppen */
+    color: #3a0066;           /* donkere tekst voor goed contrast (WCAG) */
+    border: 2px solid #6a00a8;
+    border-radius: 999px;     /* maakt de tabs rond */
+    padding: 0.25rem 0.8rem;  /* kleiner dan de knoppen */
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
 /* ---------- Paarse kaarten ---------- */
 .case-study.cats > section.purple-block {
     width: 100%;
