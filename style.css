@@ -1717,7 +1717,7 @@ body {
 }
 
 .case-study.cats .tagline {
-    margin: 0 auto;
+    margin: 0 auto 28px;     /* 28px ruimte onder de zin, zoals onder je titel */
     font-size: 1.5rem;
     font-weight: 700;
     line-height: 1.35;
