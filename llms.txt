@@ -1,0 +1,17 @@
+# Sarah El Marzouki – UX/UI-designer (student)
+
+> Portfolio van Sarah El Marzouki, student Digital Experience Design aan Thomas More in Mechelen. Ontwerpen met de gebruiker centraal: van onderzoek en wireframes tot prototypes en uitgewerkte interfaces.
+
+## Pagina's
+- [Home](https://sarah-el-marzouki-portfolio.vercel.app/index.html): overzicht, vaardigheden en werkwijze
+- [Projecten](https://sarah-el-marzouki-portfolio.vercel.app/projecten.html): alle projecten
+- [Over mij](https://sarah-el-marzouki-portfolio.vercel.app/overmij.html): wie ik ben
+
+## Projecten
+- [Cats & Cups](https://sarah-el-marzouki-portfolio.vercel.app/Kattencafe.html): toegankelijk, mobile-first herontwerp van een kattencafé-website, volgens WCAG AA
+- [Project NEXT](https://sarah-el-marzouki-portfolio.vercel.app/next.html): branding en website voor een jongerenorganisatie, groepsproject voor een echte klant
+- [Lumière Cinema](https://sarah-el-marzouki-portfolio.vercel.app/Lumiere.html): redesign van een mobiele bioscoop-app, van onderzoek tot prototype
+- [Wallpaper](https://sarah-el-marzouki-portfolio.vercel.app/wallpaper.html): project rond de Smashing Magazine Wallpaper Challenge
+
+## Contact
+- [LinkedIn](https://www.linkedin.com/in/sarah-el-marzouki-a95472432/)
