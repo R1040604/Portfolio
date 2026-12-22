@@ -1535,6 +1535,45 @@ body {
     height:auto;
     display:block;
 }
+/* Knop om het prototype te openen */
+.case-study .prototype-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 14px 22px;
+    margin: 5px 0 25px;
+
+    background: linear-gradient(to bottom, var(--button-light), var(--button-purple));
+    color: #fff;
+    border: 2px solid #13031d;
+    border-radius: 12px;
+
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+
+   
+}
+
+/* Als iemand met de muis over de knop beweegt */
+.case-study .prototype-button:hover {
+    background-color: #5e1f82;
+    border-color: #5e1f82;
+    filter: brightness(1.08);
+    transform: translateY(-3px);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    
+}
+
+/* Zichtbare aanduiding voor toetsenbordgebruikers */
+.case-study .prototype-button:focus-visible {
+    outline: 3px solid #111;
+    outline-offset: 4px;
+}
 
 /* =====================
    TABLET
