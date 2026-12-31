@@ -3589,3 +3589,36 @@ label,
     .project-card:hover,
     .project-card:focus-within { transform: none; }
 }
+
+/* Moodboard */
+.moodboard {
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.moodboard img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.moodboard figcaption {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Sketchfab-model */
+.render {
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.render iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+}
