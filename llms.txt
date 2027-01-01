@@ -11,6 +11,7 @@
 - [Cats & Cups](https://sarah-el-marzouki-portfolio.vercel.app/Kattencafe.html): toegankelijk, mobile-first herontwerp van een kattencafé-website, volgens WCAG AA
 - [Project NEXT](https://sarah-el-marzouki-portfolio.vercel.app/next.html): branding en website voor een jongerenorganisatie, groepsproject voor een echte klant
 - [Lumière Cinema](https://sarah-el-marzouki-portfolio.vercel.app/Lumiere.html): redesign van een mobiele bioscoop-app, van onderzoek tot prototype
+- [3D Design](https://sarah-el-marzouki-portfolio.vercel.app/3ddesign.html): 3D design van een mobiele voedselkraam in blender
 - [Wallpaper](https://sarah-el-marzouki-portfolio.vercel.app/wallpaper.html): project rond de Smashing Magazine Wallpaper Challenge
 
 ## Contact
